@@ -1,4 +1,4 @@
-# Tomorrow.io (tomorrow-io)
+# Tomorrow.io
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,270 +66,221 @@
 
 Tomorrow.io is a Boston-based weather intelligence platform combining a global proprietary numerical weather model, a constellation of microsatellite weather radars, and a developer-facing v4 REST API. The platform exposes 60+ hyperlocal data layers — core weather, air quality, pollen, solar, soil, fire, flood, lightning, maritime, aviation, road — together with map tiles, severe-weather event detection, routable forecast queries, climate normals, historical archive access, customer-defined locations, named insights, and threshold-based webhook alerts. Used by airlines, on-demand logistics platforms, agriculture, energy, and the US Air Force, Tomorrow.io's API is designed for ETA-aware route planning, geofenced alerting, agentic workflows, and large-scale operational decisioning under weather risk.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/tomorrow-io/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/tomorrow-io/refs/heads/main/apis.yml)
+**Areas:** Weather · Forecast · Climate · Risk Management · Air Quality · Pollen · Lightning · Severe Weather · Maps · Routing · Satellite · Microsatellites
 
-## Scope
+## Tomorrow.io on APIs.io
 
-- **Type:** Index
-- **Access:** 3rd-Party
+Everything profiled for Tomorrow.io is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tomorrow-io/](https://apis.io/providers/tomorrow-io/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (11)
 
-- Weather
-- Forecast
-- Climate
-- Risk
-- Air Quality
-- Pollen
-- Lightning
-- Severe Weather
-- Maps
-- Routing
-- Satellite
-- Microsatellites
-- Radar
-- Geospatial
-- Alerts
+- [Tomorrow.io Historical Weather API](https://apis.io/apis/tomorrow-io/tomorrow-io-historical-api/) — Retrieve historical weather observations and monthly climate normals for any point or polygon on Earth using the same field catalog as the realtime and…
+- [Tomorrow.io Events API](https://apis.io/apis/tomorrow-io/tomorrow-io-events-api/) — Retrieve severe weather events, fires, floods, lightning swarms, and custom vector events affecting a point or geometry.
+- [Tomorrow.io Weather on Routes API](https://apis.io/apis/tomorrow-io/tomorrow-io-route-api/) — Retrieve weather along an arbitrary polyline of waypoints at the times each segment is expected to be traversed — powers route optimization, logistics…
+- [Tomorrow.io Locations API](https://apis.io/apis/tomorrow-io/tomorrow-io-locations-api/) — Manage saved locations (points, polygons, lines) referenced by ``locationId`` across the Tomorrow.io APIs, with tag-based cohorts for fleet, customer, or…
+- [Tomorrow.io Alerts API](https://apis.io/apis/tomorrow-io/tomorrow-io-alerts-api/) — Create and manage threshold-based weather alerts that evaluate Tomorrow.io data layers against custom rules for linked locations and deliver notifications…
+- [Tomorrow.io Insights API](https://apis.io/apis/tomorrow-io/tomorrow-io-insights-api/) — Define and manage reusable Insights — named rules combining Tomorrow.io data layers, operators, and thresholds — that power the Events and Alerts APIs.
+- [Tomorrow.io Forecast API](https://apis.io/apis/tomorrow-io/tomorrow-io-forecast-api/) — 1h / 1d step weather forecast for the next 14 days.
+- [Tomorrow.io Maps API](https://apis.io/apis/tomorrow-io/tomorrow-io-maps-api/) — Web Mercator tile service for weather layers.
+- [Tomorrow.io Realtime API](https://apis.io/apis/tomorrow-io/tomorrow-io-realtime-api/) — Current weather conditions for a point or location.
+- [Tomorrow.io Timelines API](https://apis.io/apis/tomorrow-io/tomorrow-io-timelines-api/) — Flexible timeline retrieval across any combination of fields and timesteps.
+- [Tomorrow.io Climate API](https://apis.io/apis/tomorrow-io/tomorrow-io-climate-api/) — 30-year climate normals for a location.
 
-## Timestamps
+### Published properties
 
-- **Created:** 2026-05-24
-- **Modified:** 2026-05-24
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### Arazzo workflows (12)
 
-### Tomorrow.io Weather API
+Multi-step workflows that chain operations into a business task.
 
-Realtime conditions, 14-day forecast (minutely, hourly, daily), and flexible timeline retrieval across the full Tomorrow.io 60+ data-layer catalog for any point, polygon, or polyline on Earth.
+- [Tomorrow.io Alert Threshold Tuning](https://apis.io/arazzos/tomorrow-io/tomorrow-io-alert-threshold-tuning-workflow/)
+- [Tomorrow.io Decommission a Monitored Location](https://apis.io/arazzos/tomorrow-io/tomorrow-io-decommission-location-workflow/)
+- [Tomorrow.io Historical and Climate Normals Analysis](https://apis.io/arazzos/tomorrow-io/tomorrow-io-historical-and-normals-analysis-workflow/)
+- [Tomorrow.io Insight-Driven Alert Setup](https://apis.io/arazzos/tomorrow-io/tomorrow-io-insight-driven-alert-setup-workflow/)
+- [Tomorrow.io Insight-Scoped Event Query](https://apis.io/arazzos/tomorrow-io/tomorrow-io-insight-scoped-event-query-workflow/)
+- [Tomorrow.io Location Severe Weather Events](https://apis.io/arazzos/tomorrow-io/tomorrow-io-location-severe-weather-events-workflow/)
+- [Tomorrow.io Map Tile Precipitation Overlay](https://apis.io/arazzos/tomorrow-io/tomorrow-io-map-tile-precipitation-overlay-workflow/)
+- [Tomorrow.io Realtime Snapshot then Timelines Deep Dive](https://apis.io/arazzos/tomorrow-io/tomorrow-io-realtime-then-timelines-deep-dive-workflow/)
+- [Tomorrow.io Realtime vs Climate Normals Benchmark](https://apis.io/arazzos/tomorrow-io/tomorrow-io-realtime-vs-climate-normals-workflow/)
+- [Tomorrow.io Route Weather Hazard Scan](https://apis.io/arazzos/tomorrow-io/tomorrow-io-route-weather-hazard-scan-workflow/)
+- [Tomorrow.io Saved Location Realtime and Forecast](https://apis.io/arazzos/tomorrow-io/tomorrow-io-saved-location-realtime-forecast-workflow/)
+- [Tomorrow.io Tag and Monitor a Location Cohort](https://apis.io/arazzos/tomorrow-io/tomorrow-io-tag-location-cohort-workflow/)
 
-- **Human URL:** [https://docs.tomorrow.io/reference/welcome](https://docs.tomorrow.io/reference/welcome)
-- **Base URL:** `https://api.tomorrow.io/v4`
+#### MCP servers (1)
 
-#### Tags
+Model Context Protocol servers that expose the API to agents.
 
-- Weather
-- Realtime
-- Forecast
-- Timelines
+- [tomorrow-io](https://apis.io/servers/tomorrow-io/tomorrow-io/)
 
-#### Properties
+#### Agentic access (1)
 
-- [Documentation](https://docs.tomorrow.io/reference/welcome)
-- [API Reference](https://docs.tomorrow.io/reference/realtime-weather)
-- [API Reference](https://docs.tomorrow.io/reference/weather-forecast)
-- [API Reference](https://docs.tomorrow.io/reference/timelines-overview)
-- [OpenAPI](openapi/tomorrow-io-weather-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/tomorrow-io-weather-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/tomorrow-io-weather-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [JSON Schema](json-schema/tomorrow-io-weather-values-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Structure](json-structure/tomorrow-io-weather-values-structure.json)
-- [Example](examples/tomorrow-io-realtime-example.json)
-- [Example](examples/tomorrow-io-timelines-example.json)
+Which operations an agent can call, which act, and which need a human in the loop.
 
-### Tomorrow.io Historical Weather API
+- [Tomorrow Io Agentic Access](https://apis.io/agentic-access/tomorrow-io/tomorrow-io-agentic-access/)
 
-Retrieve historical weather observations and monthly climate normals for any point or polygon on Earth using the same field catalog as the realtime and forecast APIs.
+#### JSON Schema (5)
 
-- **Human URL:** [https://docs.tomorrow.io/reference/historical](https://docs.tomorrow.io/reference/historical)
-- **Base URL:** `https://api.tomorrow.io/v4`
+The data models the API reads and writes.
 
-#### Tags
+- [Tomorrow.io Alert](https://apis.io/schemas/tomorrow-io/tomorrow-io-alert/)
+- [Tomorrow.io Event](https://apis.io/schemas/tomorrow-io/tomorrow-io-event/)
+- [Tomorrow.io Insight](https://apis.io/schemas/tomorrow-io/tomorrow-io-insight/)
+- [Tomorrow.io Location](https://apis.io/schemas/tomorrow-io/tomorrow-io-location/)
+- [Tomorrow.io Weather Values](https://apis.io/schemas/tomorrow-io/tomorrow-io-weather-values/)
 
-- Weather
-- Historical
-- Climate
-- Climate Normals
+#### JSON Structure (1)
 
-#### Properties
+Data models expressed in JSON Structure.
 
-- [Documentation](https://docs.tomorrow.io/reference/historical)
-- [API Reference](https://docs.tomorrow.io/reference/historical-weather-retrieval)
-- [API Reference](https://docs.tomorrow.io/reference/climate-normals)
-- [OpenAPI](openapi/tomorrow-io-historical-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/tomorrow-io-historical-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/tomorrow-io-historical-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Tomorrow Io Weather Values Structure](https://apis.io/json-structure/tomorrow-io/tomorrow-io-weather-values-structure/)
 
-### Tomorrow.io Events API
+#### JSON-LD (1)
 
-Retrieve severe weather events, fires, floods, lightning swarms, and custom vector events affecting a point or geometry.
+Linked-data contexts for the provider's vocabulary.
 
-- **Human URL:** [https://docs.tomorrow.io/reference/retrieve-events-basic](https://docs.tomorrow.io/reference/retrieve-events-basic)
-- **Base URL:** `https://api.tomorrow.io/v4`
+- [Tomorrow Io Context](https://apis.io/jsonld/tomorrow-io/tomorrow-io-context/)
 
-#### Tags
+#### Vocabulary (1)
 
-- Weather
-- Events
-- Severe Weather
-- Lightning
-- Floods
-- Fire
+The provider's domain terms, defined.
 
-#### Properties
+- [Tomorrow.io Vocabulary](https://apis.io/vocabularies/tomorrow-io/tomorrow-io-vocabulary/)
 
-- [API Reference](https://docs.tomorrow.io/reference/retrieve-events-basic)
-- [Documentation](https://docs.tomorrow.io/reference/severe-weather-events)
-- [OpenAPI](openapi/tomorrow-io-events-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/tomorrow-io-events-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/tomorrow-io-events-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [JSON Schema](json-schema/tomorrow-io-event-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [Example](examples/tomorrow-io-events-example.json)
+#### Examples (5)
 
-### Tomorrow.io Weather on Routes API
+Example requests and responses.
 
-Retrieve weather along an arbitrary polyline of waypoints at the times each segment is expected to be traversed — powers route optimization, logistics planning, and ETA-aware hazard detection.
+- [Tomorrow Io Alert Example](https://apis.io/examples/tomorrow-io/tomorrow-io-alert-example/)
+- [Tomorrow Io Events Example](https://apis.io/examples/tomorrow-io/tomorrow-io-events-example/)
+- [Tomorrow Io Realtime Example](https://apis.io/examples/tomorrow-io/tomorrow-io-realtime-example/)
+- [Tomorrow Io Route Example](https://apis.io/examples/tomorrow-io/tomorrow-io-route-example/)
+- [Tomorrow Io Timelines Example](https://apis.io/examples/tomorrow-io/tomorrow-io-timelines-example/)
 
-- **Human URL:** [https://docs.tomorrow.io/reference/route](https://docs.tomorrow.io/reference/route)
-- **Base URL:** `https://api.tomorrow.io/v4`
+#### Collections (20)
 
-#### Tags
+Postman and Open Collection request collections.
 
-- Weather
-- Route
-- Logistics
-- ETA
+- [Tomorrow.io Alerts API](https://apis.io/collections/tomorrow-io/open-tomorrow-io-alerts-api/)
+- [Tomorrow.io Alerts Events API](https://apis.io/collections/tomorrow-io/open-tomorrow-io-events-api/)
+- [Tomorrow.io Alerts Forecast API](https://apis.io/collections/tomorrow-io/open-tomorrow-io-forecast-api/)
+- [Tomorrow.io Alerts Historical API](https://apis.io/collections/tomorrow-io/open-tomorrow-io-historical-api/)
+- [Tomorrow.io Alerts Insights API](https://apis.io/collections/tomorrow-io/open-tomorrow-io-insights-api/)
+- [Tomorrow.io Alerts Locations API](https://apis.io/collections/tomorrow-io/open-tomorrow-io-locations-api/)
+- [Tomorrow.io Weather Maps API](https://apis.io/collections/tomorrow-io/open-tomorrow-io-map-tiles-api/)
+- [Tomorrow.io Alerts Maps API](https://apis.io/collections/tomorrow-io/open-tomorrow-io-maps-api/)
+- [Tomorrow.io Alerts Realtime API](https://apis.io/collections/tomorrow-io/open-tomorrow-io-realtime-api/)
+- [Tomorrow.io Alerts Route API](https://apis.io/collections/tomorrow-io/open-tomorrow-io-route-api/)
+- [Tomorrow.io Alerts Timelines API](https://apis.io/collections/tomorrow-io/open-tomorrow-io-timelines-api/)
+- [Tomorrow.io Weather API](https://apis.io/collections/tomorrow-io/open-tomorrow-io-weather-api/)
+- [Tomorrow.io Alerts API](https://apis.io/collections/tomorrow-io/postman-tomorrow-io-alerts-api/)
+- [Tomorrow.io Events API](https://apis.io/collections/tomorrow-io/postman-tomorrow-io-events-api/)
+- [Tomorrow.io Historical Weather API](https://apis.io/collections/tomorrow-io/postman-tomorrow-io-historical-api/)
+- [Tomorrow.io Insights API](https://apis.io/collections/tomorrow-io/postman-tomorrow-io-insights-api/)
+- [Tomorrow.io Locations API](https://apis.io/collections/tomorrow-io/postman-tomorrow-io-locations-api/)
+- [Tomorrow.io Weather Maps API](https://apis.io/collections/tomorrow-io/postman-tomorrow-io-map-tiles-api/)
+- [Tomorrow.io Weather on Routes API](https://apis.io/collections/tomorrow-io/postman-tomorrow-io-route-api/)
+- [Tomorrow.io Weather API](https://apis.io/collections/tomorrow-io/postman-tomorrow-io-weather-api/)
 
-#### Properties
+#### Governance rules (2)
 
-- [API Reference](https://docs.tomorrow.io/reference/route)
-- [OpenAPI](openapi/tomorrow-io-route-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/tomorrow-io-route-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/tomorrow-io-route-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Example](examples/tomorrow-io-route-example.json)
+Spectral rulesets for the provider's contracts.
 
-### Tomorrow.io Weather Maps API
+- [Tomorrow.io — jsonschema rules](https://apis.io/rules/tomorrow-io/tomorrow-io-jsonschema-spectral-rules/)
+- [Tomorrow.io API Rules](https://apis.io/rules/tomorrow-io/tomorrow-io-rules/)
 
-Web Mercator (XYZ) PNG tile service for rendering Tomorrow.io weather data layers — precipitation radar, temperature, wind, clouds, air quality — directly into Mapbox, MapLibre, Leaflet, OpenLayers, or Google Maps.
+#### Security (2)
 
-- **Human URL:** [https://docs.tomorrow.io/reference/map-overview](https://docs.tomorrow.io/reference/map-overview)
-- **Base URL:** `https://api.tomorrow.io/v4`
+Authentication, trust centre, and vulnerability disclosure.
 
-#### Tags
+- [Tomorrow Io Authentication](https://apis.io/security/tomorrow-io/tomorrow-io-authentication/)
+- [Tomorrow Io Domain Security](https://apis.io/security/tomorrow-io/tomorrow-io-domain-security/)
 
-- Weather
-- Maps
-- Tiles
-- Visualization
+#### Plans and pricing (1)
 
-#### Properties
+Published plans, tiers and prices.
 
-- [Documentation](https://docs.tomorrow.io/reference/map-overview)
-- [API Reference](https://docs.tomorrow.io/reference/retrieve-a-tile-basic)
-- [OpenAPI](openapi/tomorrow-io-map-tiles-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/tomorrow-io-map-tiles-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/tomorrow-io-map-tiles-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Tomorrow Io Plans Pricing](https://apis.io/plans/tomorrow-io/tomorrow-io-plans-pricing/)
 
-### Tomorrow.io Locations API
+#### Rate limits (1)
 
-Manage saved locations (points, polygons, lines) referenced by ``locationId`` across the Tomorrow.io APIs, with tag-based cohorts for fleet, customer, or asset organization.
+Published request limits.
 
-- **Human URL:** [https://docs.tomorrow.io/reference/list-locations](https://docs.tomorrow.io/reference/list-locations)
-- **Base URL:** `https://api.tomorrow.io/v4`
+- [Tomorrow Io Rate Limits](https://apis.io/rate-limits/tomorrow-io/tomorrow-io-rate-limits/)
 
-#### Tags
+#### FinOps (1)
 
-- Weather
-- Locations
-- Geometry
+What the API costs to run, by operation.
 
-#### Properties
+- [Tomorrow Io Finops](https://apis.io/finops/tomorrow-io/tomorrow-io-finops/)
 
-- [API Reference](https://docs.tomorrow.io/reference/list-locations)
-- [OpenAPI](openapi/tomorrow-io-locations-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/tomorrow-io-locations-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/tomorrow-io-locations-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [JSON Schema](json-schema/tomorrow-io-location-schema.json) — [JSON Schema](https://json-schema.org/specification)
+## Where to find this API
 
-### Tomorrow.io Alerts API
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-Create and manage threshold-based weather alerts that evaluate Tomorrow.io data layers against custom rules for linked locations and deliver notifications via webhook, email, and the Tomorrow.io app.
-
-- **Human URL:** [https://docs.tomorrow.io/reference/create-alerts](https://docs.tomorrow.io/reference/create-alerts)
-- **Base URL:** `https://api.tomorrow.io/v4`
-
-#### Tags
-
-- Weather
-- Alerts
-- Webhooks
-- Notifications
-
-#### Properties
-
-- [API Reference](https://docs.tomorrow.io/reference/create-alerts)
-- [OpenAPI](openapi/tomorrow-io-alerts-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/tomorrow-io-alerts-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/tomorrow-io-alerts-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [JSON Schema](json-schema/tomorrow-io-alert-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [Example](examples/tomorrow-io-alert-example.json)
-
-### Tomorrow.io Insights API
-
-Define and manage reusable Insights — named rules combining Tomorrow.io data layers, operators, and thresholds — that power the Events and Alerts APIs.
-
-- **Human URL:** [https://docs.tomorrow.io/reference/list-insights](https://docs.tomorrow.io/reference/list-insights)
-- **Base URL:** `https://api.tomorrow.io/v4`
-
-#### Tags
-
-- Weather
-- Insights
-- Rules
-
-#### Properties
-
-- [API Reference](https://docs.tomorrow.io/reference/list-insights)
-- [OpenAPI](openapi/tomorrow-io-insights-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/tomorrow-io-insights-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/tomorrow-io-insights-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [JSON Schema](json-schema/tomorrow-io-insight-schema.json) — [JSON Schema](https://json-schema.org/specification)
-
-## Common Properties
-
-- [Arazzo Workflows](arazzo/) — [Arazzo Specification](https://spec.openapis.org/arazzo/latest.html)
-- [Portal](https://www.tomorrow.io)
+- [Website](https://www.tomorrow.io/)
 - [Documentation](https://docs.tomorrow.io)
-- [API Reference](https://docs.tomorrow.io/reference/welcome)
-- [Authentication](https://app.tomorrow.io/development/keys)
-- [Sign Up](https://app.tomorrow.io/signup)
-- [Console](https://app.tomorrow.io/signin)
-- [Sandbox](https://docs.tomorrow.io/recipes)
-- [Getting Started](https://docs.tomorrow.io/reference/getting-started)
-- [Rate Limits](https://docs.tomorrow.io/reference/rate-limiting)
-- [Errors](https://docs.tomorrow.io/reference/error-handling)
-- [Changelog](https://docs.tomorrow.io/reference/release-notes)
-- [Documentation](https://docs.tomorrow.io/llms.txt)
-- [Documentation](https://docs.tomorrow.io/reference/tomorrow-io-mcp)
+- [Getting started](https://docs.tomorrow.io/reference/getting-started)
+- [API reference](https://docs.tomorrow.io/reference/welcome)
 - [Pricing](https://www.tomorrow.io/pricing/)
-- [Terms of Service](https://www.tomorrow.io/legal/tos/)
-- [Privacy Policy](https://www.tomorrow.io/legal/privacy-policy/)
 - [Support](https://support.tomorrow.io)
+- [Changelog](https://docs.tomorrow.io/reference/release-notes)
 - [Blog](https://www.tomorrow.io/blog/)
-- [GitHub Organization](https://github.com/Tomorrow-IO-API)
-- [SDK](https://github.com/Tomorrow-IO-API/tomorrow-postman)
-- [SDK](https://github.com/Tomorrow-IO-API/tomorrow-samples)
-- [SDK](https://github.com/Tomorrow-IO-API/tomorrow-route-mapbox)
-- [SDK](https://github.com/Tomorrow-IO-API/tomorrow-timelines-widget)
-- [SDK](https://github.com/Tomorrow-IO-API/tomorrow-events-charts)
-- [SDK](https://github.com/Tomorrow-IO-API/tomorrow-api-proxy)
-- [SDK](https://github.com/Tomorrow-IO-API/tomorrow-netlify)
-- [SDK](https://github.com/Tomorrow-IO-API/tomorrow-map-spectrums)
-- [SDK](https://github.com/Tomorrow-IO-API/tomorrow-weather-codes)
-- [SDK](https://github.com/Tomorrow-IO-API/climate-normals)
-- [LinkedIn](https://www.linkedin.com/company/tomorrow-io)
-- [Twitter](https://twitter.com/tomorrow_io)
-- [Spectral Rules](rules/tomorrow-io-rules.yml)
-- [Vocabulary](vocabulary/tomorrow-io-vocabulary.yml)
-- [JSON-LD](json-ld/tomorrow-io-context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
-- [Plans](plans/tomorrow-io-plans-pricing.yml)
-- [Rate Limits](rate-limits/tomorrow-io-rate-limits.yml)
-- [Fin Ops](finops/tomorrow-io-finops.yml)
-- [Features](undefined)
-- [Use Cases](undefined)
-- [Integrations](undefined)
-- [Solutions](undefined)
+- [Terms of service](https://www.tomorrow.io/legal/tos/)
+- [Privacy policy](https://www.tomorrow.io/legal/privacy-policy/)
+- [GitHub](https://github.com/Tomorrow-IO-API)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 56.3** — strong · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 65.0 |
+| Contract quality | 60.7 |
+| Contract governance | 27.3 |
+| Operational transparency | 28.9 |
+| Developer ergonomics | 73.8 |
+| Access clarity | 60.5 |
+
+**Agent readiness 37.4** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | verified |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tomorrow-io/](https://apis.io/providers/tomorrow-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Tomorrow.io: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/tomorrow-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
