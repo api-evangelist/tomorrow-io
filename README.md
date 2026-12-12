@@ -107,6 +107,12 @@ Multi-step workflows that chain operations into a business task.
 - [Tomorrow.io Saved Location Realtime and Forecast](https://apis.io/arazzos/tomorrow-io/tomorrow-io-saved-location-realtime-forecast-workflow/)
 - [Tomorrow.io Tag and Monitor a Location Cohort](https://apis.io/arazzos/tomorrow-io/tomorrow-io-tag-location-cohort-workflow/)
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Tomorrow Io Webhooks](https://apis.io/asyncapis/tomorrow-io/tomorrow-io-webhooks/)
+
 #### MCP servers (1)
 
 Model Context Protocol servers that expose the API to agents.
@@ -117,23 +123,29 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Tomorrow Io Agentic Access](https://apis.io/agentic-access/tomorrow-io/tomorrow-io-agentic-access/)
+- [Tomorrow.io Agentic Access](https://apis.io/agentic-access/tomorrow-io/tomorrow-io-agentic-access/)
 
-#### JSON Schema (5)
+#### JSON Schema (11)
 
 The data models the API reads and writes.
 
 - [Tomorrow.io Alert](https://apis.io/schemas/tomorrow-io/tomorrow-io-alert/)
+- [ClimateNormalsRequest](https://apis.io/schemas/tomorrow-io/tomorrow-io-climate-normals-request/)
+- [ClimateNormalsResponse](https://apis.io/schemas/tomorrow-io/tomorrow-io-climate-normals-response/)
 - [Tomorrow.io Event](https://apis.io/schemas/tomorrow-io/tomorrow-io-event/)
+- [HistoricalRequest](https://apis.io/schemas/tomorrow-io/tomorrow-io-historical-request/)
+- [HistoricalResponse](https://apis.io/schemas/tomorrow-io/tomorrow-io-historical-response/)
 - [Tomorrow.io Insight](https://apis.io/schemas/tomorrow-io/tomorrow-io-insight/)
 - [Tomorrow.io Location](https://apis.io/schemas/tomorrow-io/tomorrow-io-location/)
+- [RouteRequest](https://apis.io/schemas/tomorrow-io/tomorrow-io-route-request/)
+- [RouteResponse](https://apis.io/schemas/tomorrow-io/tomorrow-io-route-response/)
 - [Tomorrow.io Weather Values](https://apis.io/schemas/tomorrow-io/tomorrow-io-weather-values/)
 
 #### JSON Structure (1)
 
 Data models expressed in JSON Structure.
 
-- [Tomorrow Io Weather Values Structure](https://apis.io/json-structure/tomorrow-io/tomorrow-io-weather-values-structure/)
+- [Tomorrow.io Weather Values Structure](https://apis.io/json-structure/tomorrow-io/tomorrow-io-weather-values-structure/)
 
 #### JSON-LD (1)
 
@@ -151,11 +163,11 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Tomorrow Io Alert Example](https://apis.io/examples/tomorrow-io/tomorrow-io-alert-example/)
-- [Tomorrow Io Events Example](https://apis.io/examples/tomorrow-io/tomorrow-io-events-example/)
-- [Tomorrow Io Realtime Example](https://apis.io/examples/tomorrow-io/tomorrow-io-realtime-example/)
-- [Tomorrow Io Route Example](https://apis.io/examples/tomorrow-io/tomorrow-io-route-example/)
-- [Tomorrow Io Timelines Example](https://apis.io/examples/tomorrow-io/tomorrow-io-timelines-example/)
+- [Tomorrow.io Alert Example](https://apis.io/examples/tomorrow-io/tomorrow-io-alert-example/)
+- [Tomorrow.io Events Example](https://apis.io/examples/tomorrow-io/tomorrow-io-events-example/)
+- [Tomorrow.io Realtime Example](https://apis.io/examples/tomorrow-io/tomorrow-io-realtime-example/)
+- [Tomorrow.io Route Example](https://apis.io/examples/tomorrow-io/tomorrow-io-route-example/)
+- [Tomorrow.io Timelines Example](https://apis.io/examples/tomorrow-io/tomorrow-io-timelines-example/)
 
 #### Collections (20)
 
@@ -182,6 +194,22 @@ Postman and Open Collection request collections.
 - [Tomorrow.io Weather on Routes API](https://apis.io/collections/tomorrow-io/postman-tomorrow-io-route-api/)
 - [Tomorrow.io Weather API](https://apis.io/collections/tomorrow-io/postman-tomorrow-io-weather-api/)
 
+#### Overlays (11)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Tomorrow.io Alerts Api Phrasing Overlay](https://apis.io/overlays/tomorrow-io/tomorrow-io-alerts-api-phrasing-overlay/)
+- [Tomorrow.io Climate Api Phrasing Overlay](https://apis.io/overlays/tomorrow-io/tomorrow-io-climate-api-phrasing-overlay/)
+- [Tomorrow.io Events Api Phrasing Overlay](https://apis.io/overlays/tomorrow-io/tomorrow-io-events-api-phrasing-overlay/)
+- [Tomorrow.io Forecast Api Phrasing Overlay](https://apis.io/overlays/tomorrow-io/tomorrow-io-forecast-api-phrasing-overlay/)
+- [Tomorrow.io Historical Api Phrasing Overlay](https://apis.io/overlays/tomorrow-io/tomorrow-io-historical-api-phrasing-overlay/)
+- [Tomorrow.io Insights Api Phrasing Overlay](https://apis.io/overlays/tomorrow-io/tomorrow-io-insights-api-phrasing-overlay/)
+- [Tomorrow.io Locations Api Phrasing Overlay](https://apis.io/overlays/tomorrow-io/tomorrow-io-locations-api-phrasing-overlay/)
+- [Tomorrow.io Maps Api Phrasing Overlay](https://apis.io/overlays/tomorrow-io/tomorrow-io-maps-api-phrasing-overlay/)
+- [Tomorrow.io Realtime Api Phrasing Overlay](https://apis.io/overlays/tomorrow-io/tomorrow-io-realtime-api-phrasing-overlay/)
+- [Tomorrow.io Route Api Phrasing Overlay](https://apis.io/overlays/tomorrow-io/tomorrow-io-route-api-phrasing-overlay/)
+- [Tomorrow.io Timelines Api Phrasing Overlay](https://apis.io/overlays/tomorrow-io/tomorrow-io-timelines-api-phrasing-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -193,26 +221,26 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Tomorrow Io Authentication](https://apis.io/security/tomorrow-io/tomorrow-io-authentication/)
-- [Tomorrow Io Domain Security](https://apis.io/security/tomorrow-io/tomorrow-io-domain-security/)
+- [Tomorrow.io Authentication](https://apis.io/security/tomorrow-io/tomorrow-io-authentication/)
+- [Tomorrow.io Domain Security](https://apis.io/security/tomorrow-io/tomorrow-io-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Tomorrow Io Plans Pricing](https://apis.io/plans/tomorrow-io/tomorrow-io-plans-pricing/)
+- [Tomorrow.io Plans Pricing](https://apis.io/plans/tomorrow-io/tomorrow-io-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Tomorrow Io Rate Limits](https://apis.io/rate-limits/tomorrow-io/tomorrow-io-rate-limits/)
+- [Tomorrow.io Rate Limits](https://apis.io/rate-limits/tomorrow-io/tomorrow-io-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Tomorrow Io Finops](https://apis.io/finops/tomorrow-io/tomorrow-io-finops/)
+- [Tomorrow.io Finops](https://apis.io/finops/tomorrow-io/tomorrow-io-finops/)
 
 ## Where to find this API
 
@@ -229,21 +257,22 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Terms of service](https://www.tomorrow.io/legal/tos/)
 - [Privacy policy](https://www.tomorrow.io/legal/privacy-policy/)
 - [GitHub](https://github.com/Tomorrow-IO-API)
+- [Status](https://status.tomorrow.io/)
 
 ## API Evangelist rating
 
-**Kin Score 56.3** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 56.9** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 65.0 |
-| Contract quality | 60.7 |
+| Discoverability | 71.7 |
+| Contract quality | 68.0 |
 | Contract governance | 27.3 |
-| Operational transparency | 28.9 |
-| Developer ergonomics | 73.8 |
-| Access clarity | 60.5 |
+| Operational transparency | 26.2 |
+| Developer ergonomics | 82.1 |
+| Access clarity | 48.9 |
 
-**Agent readiness 37.4** — agent-ready
+**Agent readiness 39.3** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -253,7 +282,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | verified |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | documented (partial credit) |
+| Error Semantics | verified |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
@@ -268,8 +297,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tomorrow-io/](https://apis.io/providers/tomorrow-io/).
 
