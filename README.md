@@ -251,6 +251,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Getting started](https://docs.tomorrow.io/reference/getting-started)
 - [API reference](https://docs.tomorrow.io/reference/welcome)
 - [Pricing](https://www.tomorrow.io/pricing/)
+- [Sign up](https://app.tomorrow.io/signup)
 - [Support](https://support.tomorrow.io)
 - [Changelog](https://docs.tomorrow.io/reference/release-notes)
 - [Blog](https://www.tomorrow.io/blog/)
